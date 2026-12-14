@@ -1,0 +1,110 @@
+{
+  "descriptivaSegundos": {
+    "codeless": {
+      "media": 5.783,
+      "mediana": 5.686,
+      "varianza": 0.08695,
+      "desviacion": 0.2949,
+      "shapiroP": 1.636e-06
+    },
+    "jasmine": {
+      "media": 1.089,
+      "mediana": 1.079,
+      "varianza": 0.002657,
+      "desviacion": 0.05155,
+      "shapiroP": 2.527e-05
+    },
+    "webdriver": {
+      "media": 1.497,
+      "mediana": 1.493,
+      "varianza": 0.001653,
+      "desviacion": 0.04066,
+      "shapiroP": 0.2922
+    }
+  },
+  "todasNormales": false,
+  "pruebaGlobal": {
+    "nombre": "Kruskal-Wallis",
+    "estadistico": 79.13,
+    "p": 6.566e-18
+  },
+  "paresBonferroniP": {
+    "codeless vs jasmine": 9.043e-11,
+    "codeless vs webdriver": 8.997e-11,
+    "jasmine vs webdriver": 8.992e-11
+  },
+  "levene": {
+    "estadistico": 8.379,
+    "p": 0.0004702
+  },
+  "spearmanCorridaVsTiempo": {
+    "codeless": {
+      "rho": 0.2439,
+      "p": 0.1941
+    },
+    "jasmine": {
+      "rho": 0.08812,
+      "p": 0.6433
+    },
+    "webdriver": {
+      "rho": 0.2367,
+      "p": 0.2078
+    }
+  },
+  "deteccion": {
+    "w1-posicion-mas-uno": {
+      "codeless": true,
+      "jasmine": true,
+      "webdriver": true
+    },
+    "w2-lista-sin-numeros": {
+      "codeless": true,
+      "jasmine": true,
+      "webdriver": true
+    },
+    "w3-vacia-mal": {
+      "codeless": true,
+      "jasmine": true,
+      "webdriver": true
+    },
+    "w4-sin-no-encontrado": {
+      "codeless": true,
+      "jasmine": true,
+      "webdriver": true
+    }
+  },
+  "mantenibilidad": {
+    "codeless": {
+      "lineas": 297,
+      "lineasConLocalizadorResultado": 6
+    },
+    "jasmine": {
+      "lineas": 59,
+      "lineasConLocalizadorResultado": 1
+    },
+    "webdriver": {
+      "lineas": 62,
+      "lineasConLocalizadorResultado": 1
+    }
+  },
+  "roiEstimado": {
+    "codeless": {
+      "ahorroUSD": 236.1,
+      "mantenimientoUSD": 60.0,
+      "horasEquilibrio": 17.61,
+      "roi": 2.578
+    },
+    "jasmine": {
+      "ahorroUSD": 239.3,
+      "mantenimientoUSD": 10.0,
+      "horasEquilibrio": 22.93,
+      "roi": 12.67
+    },
+    "webdriver": {
+      "ahorroUSD": 239.0,
+      "mantenimientoUSD": 10.0,
+      "horasEquilibrio": 22.9,
+      "roi": 9.622
+    }
+  }
+}

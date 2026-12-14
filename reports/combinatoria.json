@@ -1,0 +1,2307 @@
+{
+  "exhaustivo": 576,
+  "t2": {
+    "herramienta": "ACTS Basic 1.0, IPOG, fuerza 2 (regenerado ahora)",
+    "totalCasos": 36,
+    "resumen": {
+      "corregida": 0,
+      "f1-while-menor": 0,
+      "f2-posicion-mas-uno": 1,
+      "f3-sin-lista-vacia": 8,
+      "f4-fin-corto": 0,
+      "f5-sin-nulo": 5,
+      "f6-sin-numero": 13,
+      "f7-direccion-invertida": 0
+    },
+    "ordenPorRiesgo": [
+      16,
+      5,
+      28,
+      34,
+      4,
+      17,
+      15,
+      29,
+      3,
+      22,
+      27,
+      18,
+      9,
+      10,
+      33,
+      23,
+      36,
+      24,
+      30,
+      35,
+      21,
+      6,
+      14,
+      1,
+      11,
+      20,
+      12,
+      2,
+      13,
+      26,
+      32,
+      19,
+      8,
+      25,
+      7,
+      31
+    ],
+    "casos": [
+      {
+        "id": 1,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "primero",
+        "tipoValor": "entero",
+        "riesgo": 4.3,
+        "detecta": [
+          "f2-posicion-mas-uno"
+        ]
+      },
+      {
+        "id": 2,
+        "tamano": "pocos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "primero",
+        "tipoValor": "decimal",
+        "riesgo": 4,
+        "detecta": []
+      },
+      {
+        "id": 3,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "primero",
+        "tipoValor": "texto",
+        "riesgo": 5.9,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 4,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "primero",
+        "tipoValor": "indefinido",
+        "riesgo": 6.3,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 5,
+        "tamano": "uno",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "primero",
+        "tipoValor": "nan",
+        "riesgo": 6.9,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 6,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "primero",
+        "tipoValor": "nulo",
+        "riesgo": 4.6,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 7,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "medio",
+        "tipoValor": "entero",
+        "riesgo": 2.5,
+        "detecta": []
+      },
+      {
+        "id": 8,
+        "tamano": "vacia",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "medio",
+        "tipoValor": "decimal",
+        "riesgo": 2.7,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 9,
+        "tamano": "uno",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "medio",
+        "tipoValor": "texto",
+        "riesgo": 5.3,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 10,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "medio",
+        "tipoValor": "indefinido",
+        "riesgo": 5.2,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 11,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "medio",
+        "tipoValor": "nan",
+        "riesgo": 4.3,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 12,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "medio",
+        "tipoValor": "nulo",
+        "riesgo": 4.1,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 13,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ultimo",
+        "tipoValor": "entero",
+        "riesgo": 3.7,
+        "detecta": []
+      },
+      {
+        "id": 14,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ultimo",
+        "tipoValor": "decimal",
+        "riesgo": 4.4,
+        "detecta": []
+      },
+      {
+        "id": 15,
+        "tamano": "vacia",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ultimo",
+        "tipoValor": "texto",
+        "riesgo": 6.2,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 16,
+        "tamano": "uno",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "ultimo",
+        "tipoValor": "indefinido",
+        "riesgo": 7.4,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 17,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ultimo",
+        "tipoValor": "nan",
+        "riesgo": 6.3,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 18,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ultimo",
+        "tipoValor": "nulo",
+        "riesgo": 5.4,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 19,
+        "tamano": "vacia",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_menor",
+        "tipoValor": "entero",
+        "riesgo": 2.9,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 20,
+        "tamano": "uno",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_menor",
+        "tipoValor": "decimal",
+        "riesgo": 4.3,
+        "detecta": []
+      },
+      {
+        "id": 21,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_menor",
+        "tipoValor": "texto",
+        "riesgo": 4.8,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 22,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_menor",
+        "tipoValor": "indefinido",
+        "riesgo": 5.7,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 23,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "ausente_menor",
+        "tipoValor": "nan",
+        "riesgo": 5.1,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 24,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_menor",
+        "tipoValor": "nulo",
+        "riesgo": 4.9,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 25,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_mayor",
+        "tipoValor": "entero",
+        "riesgo": 2.6,
+        "detecta": []
+      },
+      {
+        "id": 26,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_mayor",
+        "tipoValor": "decimal",
+        "riesgo": 3.3,
+        "detecta": []
+      },
+      {
+        "id": 27,
+        "tamano": "vacia",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_mayor",
+        "tipoValor": "texto",
+        "riesgo": 5.5,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 28,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_mayor",
+        "tipoValor": "indefinido",
+        "riesgo": 6.7,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 29,
+        "tamano": "uno",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_mayor",
+        "tipoValor": "nan",
+        "riesgo": 6.2,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 30,
+        "tamano": "uno",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "ausente_mayor",
+        "tipoValor": "nulo",
+        "riesgo": 4.9,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 31,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_entre",
+        "tipoValor": "entero",
+        "riesgo": 2.3,
+        "detecta": []
+      },
+      {
+        "id": 32,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_entre",
+        "tipoValor": "decimal",
+        "riesgo": 3,
+        "detecta": []
+      },
+      {
+        "id": 33,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_entre",
+        "tipoValor": "texto",
+        "riesgo": 5.2,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 34,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_entre",
+        "tipoValor": "indefinido",
+        "riesgo": 6.4,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 35,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_entre",
+        "tipoValor": "nan",
+        "riesgo": 4.9,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 36,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_entre",
+        "tipoValor": "nulo",
+        "riesgo": 5,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      }
+    ]
+  },
+  "t3": {
+    "herramienta": "ACTS Basic 1.0, IPOG, fuerza 3 (regenerado ahora)",
+    "totalCasos": 144,
+    "resumen": {
+      "corregida": 0,
+      "f1-while-menor": 2,
+      "f2-posicion-mas-uno": 6,
+      "f3-sin-lista-vacia": 36,
+      "f4-fin-corto": 2,
+      "f5-sin-nulo": 18,
+      "f6-sin-numero": 54,
+      "f7-direccion-invertida": 2
+    },
+    "ordenPorRiesgo": [
+      62,
+      61,
+      14,
+      10,
+      58,
+      66,
+      63,
+      64,
+      13,
+      57,
+      65,
+      18,
+      16,
+      68,
+      86,
+      110,
+      17,
+      38,
+      15,
+      70,
+      85,
+      109,
+      134,
+      11,
+      20,
+      59,
+      60,
+      67,
+      9,
+      82,
+      90,
+      106,
+      114,
+      42,
+      69,
+      87,
+      88,
+      111,
+      133,
+      22,
+      12,
+      19,
+      81,
+      89,
+      105,
+      113,
+      130,
+      138,
+      21,
+      34,
+      112,
+      39,
+      83,
+      84,
+      92,
+      107,
+      108,
+      129,
+      137,
+      37,
+      50,
+      6,
+      24,
+      33,
+      54,
+      71,
+      72,
+      135,
+      136,
+      94,
+      118,
+      131,
+      132,
+      140,
+      40,
+      46,
+      91,
+      115,
+      116,
+      36,
+      43,
+      53,
+      23,
+      41,
+      93,
+      117,
+      142,
+      139,
+      56,
+      2,
+      35,
+      44,
+      78,
+      95,
+      102,
+      141,
+      51,
+      1,
+      7,
+      49,
+      55,
+      126,
+      143,
+      5,
+      96,
+      119,
+      120,
+      47,
+      4,
+      45,
+      52,
+      8,
+      74,
+      98,
+      144,
+      30,
+      48,
+      3,
+      73,
+      79,
+      97,
+      103,
+      122,
+      77,
+      101,
+      26,
+      29,
+      76,
+      100,
+      121,
+      127,
+      80,
+      104,
+      125,
+      25,
+      31,
+      124,
+      75,
+      99,
+      128,
+      28,
+      32,
+      123,
+      27
+    ],
+    "casos": [
+      {
+        "id": 1,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "primero",
+        "tipoValor": "entero",
+        "riesgo": 4,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 2,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "primero",
+        "tipoValor": "entero",
+        "riesgo": 4.3,
+        "detecta": [
+          "f2-posicion-mas-uno"
+        ]
+      },
+      {
+        "id": 3,
+        "tamano": "pocos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "primero",
+        "tipoValor": "entero",
+        "riesgo": 3.3,
+        "detecta": [
+          "f2-posicion-mas-uno",
+          "f7-direccion-invertida"
+        ]
+      },
+      {
+        "id": 4,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "primero",
+        "tipoValor": "entero",
+        "riesgo": 3.7,
+        "detecta": []
+      },
+      {
+        "id": 5,
+        "tamano": "vacia",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "primero",
+        "tipoValor": "decimal",
+        "riesgo": 3.9,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 6,
+        "tamano": "uno",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "primero",
+        "tipoValor": "decimal",
+        "riesgo": 5,
+        "detecta": []
+      },
+      {
+        "id": 7,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "primero",
+        "tipoValor": "decimal",
+        "riesgo": 4,
+        "detecta": []
+      },
+      {
+        "id": 8,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "primero",
+        "tipoValor": "decimal",
+        "riesgo": 3.6,
+        "detecta": []
+      },
+      {
+        "id": 9,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "primero",
+        "tipoValor": "texto",
+        "riesgo": 5.8,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 10,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "primero",
+        "tipoValor": "texto",
+        "riesgo": 6.9,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 11,
+        "tamano": "pocos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "primero",
+        "tipoValor": "texto",
+        "riesgo": 5.9,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 12,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "primero",
+        "tipoValor": "texto",
+        "riesgo": 5.5,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 13,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "primero",
+        "tipoValor": "indefinido",
+        "riesgo": 6.7,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 14,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "primero",
+        "tipoValor": "indefinido",
+        "riesgo": 7,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 15,
+        "tamano": "pocos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "primero",
+        "tipoValor": "indefinido",
+        "riesgo": 6,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 16,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "primero",
+        "tipoValor": "indefinido",
+        "riesgo": 6.4,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 17,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "primero",
+        "tipoValor": "nan",
+        "riesgo": 6.2,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 18,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "primero",
+        "tipoValor": "nan",
+        "riesgo": 6.5,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 19,
+        "tamano": "pocos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "primero",
+        "tipoValor": "nan",
+        "riesgo": 5.5,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 20,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "primero",
+        "tipoValor": "nan",
+        "riesgo": 5.9,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 21,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "primero",
+        "tipoValor": "nulo",
+        "riesgo": 5.3,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 22,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "primero",
+        "tipoValor": "nulo",
+        "riesgo": 5.6,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 23,
+        "tamano": "pocos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "primero",
+        "tipoValor": "nulo",
+        "riesgo": 4.6,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 24,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "primero",
+        "tipoValor": "nulo",
+        "riesgo": 5,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 25,
+        "tamano": "vacia",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "medio",
+        "tipoValor": "entero",
+        "riesgo": 2.8,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 26,
+        "tamano": "uno",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "medio",
+        "tipoValor": "entero",
+        "riesgo": 3.1,
+        "detecta": [
+          "f1-while-menor",
+          "f2-posicion-mas-uno",
+          "f4-fin-corto"
+        ]
+      },
+      {
+        "id": 27,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "medio",
+        "tipoValor": "entero",
+        "riesgo": 2.1,
+        "detecta": [
+          "f2-posicion-mas-uno"
+        ]
+      },
+      {
+        "id": 28,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "medio",
+        "tipoValor": "entero",
+        "riesgo": 2.5,
+        "detecta": []
+      },
+      {
+        "id": 29,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "medio",
+        "tipoValor": "decimal",
+        "riesgo": 3.1,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 30,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "medio",
+        "tipoValor": "decimal",
+        "riesgo": 3.4,
+        "detecta": []
+      },
+      {
+        "id": 31,
+        "tamano": "pocos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "medio",
+        "tipoValor": "decimal",
+        "riesgo": 2.8,
+        "detecta": []
+      },
+      {
+        "id": 32,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "medio",
+        "tipoValor": "decimal",
+        "riesgo": 2.4,
+        "detecta": []
+      },
+      {
+        "id": 33,
+        "tamano": "vacia",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "medio",
+        "tipoValor": "texto",
+        "riesgo": 5,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 34,
+        "tamano": "uno",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "medio",
+        "tipoValor": "texto",
+        "riesgo": 5.3,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 35,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "medio",
+        "tipoValor": "texto",
+        "riesgo": 4.3,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 36,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "medio",
+        "tipoValor": "texto",
+        "riesgo": 4.7,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 37,
+        "tamano": "vacia",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "medio",
+        "tipoValor": "indefinido",
+        "riesgo": 5.1,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 38,
+        "tamano": "uno",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "medio",
+        "tipoValor": "indefinido",
+        "riesgo": 6.2,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 39,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "medio",
+        "tipoValor": "indefinido",
+        "riesgo": 5.2,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 40,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "medio",
+        "tipoValor": "indefinido",
+        "riesgo": 4.8,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 41,
+        "tamano": "vacia",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "medio",
+        "tipoValor": "nan",
+        "riesgo": 4.6,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 42,
+        "tamano": "uno",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "medio",
+        "tipoValor": "nan",
+        "riesgo": 5.7,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 43,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "medio",
+        "tipoValor": "nan",
+        "riesgo": 4.7,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 44,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "medio",
+        "tipoValor": "nan",
+        "riesgo": 4.3,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 45,
+        "tamano": "vacia",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "medio",
+        "tipoValor": "nulo",
+        "riesgo": 3.7,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 46,
+        "tamano": "uno",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "medio",
+        "tipoValor": "nulo",
+        "riesgo": 4.8,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 47,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "medio",
+        "tipoValor": "nulo",
+        "riesgo": 3.8,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 48,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "medio",
+        "tipoValor": "nulo",
+        "riesgo": 3.4,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 49,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "ultimo",
+        "tipoValor": "entero",
+        "riesgo": 4,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 50,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ultimo",
+        "tipoValor": "entero",
+        "riesgo": 5.1,
+        "detecta": [
+          "f2-posicion-mas-uno"
+        ]
+      },
+      {
+        "id": 51,
+        "tamano": "pocos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ultimo",
+        "tipoValor": "entero",
+        "riesgo": 4.1,
+        "detecta": [
+          "f1-while-menor",
+          "f2-posicion-mas-uno",
+          "f4-fin-corto",
+          "f7-direccion-invertida"
+        ]
+      },
+      {
+        "id": 52,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ultimo",
+        "tipoValor": "entero",
+        "riesgo": 3.7,
+        "detecta": []
+      },
+      {
+        "id": 53,
+        "tamano": "vacia",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ultimo",
+        "tipoValor": "decimal",
+        "riesgo": 4.7,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 54,
+        "tamano": "uno",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "ultimo",
+        "tipoValor": "decimal",
+        "riesgo": 5,
+        "detecta": []
+      },
+      {
+        "id": 55,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ultimo",
+        "tipoValor": "decimal",
+        "riesgo": 4,
+        "detecta": []
+      },
+      {
+        "id": 56,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ultimo",
+        "tipoValor": "decimal",
+        "riesgo": 4.4,
+        "detecta": []
+      },
+      {
+        "id": 57,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ultimo",
+        "tipoValor": "texto",
+        "riesgo": 6.6,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 58,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ultimo",
+        "tipoValor": "texto",
+        "riesgo": 6.9,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 59,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ultimo",
+        "tipoValor": "texto",
+        "riesgo": 5.9,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 60,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "ultimo",
+        "tipoValor": "texto",
+        "riesgo": 5.9,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 61,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ultimo",
+        "tipoValor": "indefinido",
+        "riesgo": 7.1,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 62,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ultimo",
+        "tipoValor": "indefinido",
+        "riesgo": 7.4,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 63,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ultimo",
+        "tipoValor": "indefinido",
+        "riesgo": 6.8,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 64,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ultimo",
+        "tipoValor": "indefinido",
+        "riesgo": 6.8,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 65,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ultimo",
+        "tipoValor": "nan",
+        "riesgo": 6.6,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 66,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ultimo",
+        "tipoValor": "nan",
+        "riesgo": 6.9,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 67,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ultimo",
+        "tipoValor": "nan",
+        "riesgo": 5.9,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 68,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ultimo",
+        "tipoValor": "nan",
+        "riesgo": 6.3,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 69,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ultimo",
+        "tipoValor": "nulo",
+        "riesgo": 5.7,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 70,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ultimo",
+        "tipoValor": "nulo",
+        "riesgo": 6,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 71,
+        "tamano": "pocos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "ultimo",
+        "tipoValor": "nulo",
+        "riesgo": 5,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 72,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ultimo",
+        "tipoValor": "nulo",
+        "riesgo": 5,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 73,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_menor",
+        "tipoValor": "entero",
+        "riesgo": 3.3,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 74,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_menor",
+        "tipoValor": "entero",
+        "riesgo": 3.6,
+        "detecta": []
+      },
+      {
+        "id": 75,
+        "tamano": "pocos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "ausente_menor",
+        "tipoValor": "entero",
+        "riesgo": 2.6,
+        "detecta": []
+      },
+      {
+        "id": 76,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_menor",
+        "tipoValor": "entero",
+        "riesgo": 3,
+        "detecta": []
+      },
+      {
+        "id": 77,
+        "tamano": "vacia",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_menor",
+        "tipoValor": "decimal",
+        "riesgo": 3.2,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 78,
+        "tamano": "uno",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_menor",
+        "tipoValor": "decimal",
+        "riesgo": 4.3,
+        "detecta": []
+      },
+      {
+        "id": 79,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_menor",
+        "tipoValor": "decimal",
+        "riesgo": 3.3,
+        "detecta": []
+      },
+      {
+        "id": 80,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "ausente_menor",
+        "tipoValor": "decimal",
+        "riesgo": 2.9,
+        "detecta": []
+      },
+      {
+        "id": 81,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_menor",
+        "tipoValor": "texto",
+        "riesgo": 5.5,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 82,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_menor",
+        "tipoValor": "texto",
+        "riesgo": 5.8,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 83,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_menor",
+        "tipoValor": "texto",
+        "riesgo": 5.2,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 84,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_menor",
+        "tipoValor": "texto",
+        "riesgo": 5.2,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 85,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_menor",
+        "tipoValor": "indefinido",
+        "riesgo": 6,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 86,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_menor",
+        "tipoValor": "indefinido",
+        "riesgo": 6.3,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 87,
+        "tamano": "pocos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_menor",
+        "tipoValor": "indefinido",
+        "riesgo": 5.7,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 88,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_menor",
+        "tipoValor": "indefinido",
+        "riesgo": 5.7,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 89,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_menor",
+        "tipoValor": "nan",
+        "riesgo": 5.5,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 90,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_menor",
+        "tipoValor": "nan",
+        "riesgo": 5.8,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 91,
+        "tamano": "pocos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "ausente_menor",
+        "tipoValor": "nan",
+        "riesgo": 4.8,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 92,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_menor",
+        "tipoValor": "nan",
+        "riesgo": 5.2,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 93,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_menor",
+        "tipoValor": "nulo",
+        "riesgo": 4.6,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 94,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_menor",
+        "tipoValor": "nulo",
+        "riesgo": 4.9,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 95,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_menor",
+        "tipoValor": "nulo",
+        "riesgo": 4.3,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 96,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_menor",
+        "tipoValor": "nulo",
+        "riesgo": 3.9,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 97,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_mayor",
+        "tipoValor": "entero",
+        "riesgo": 3.3,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 98,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_mayor",
+        "tipoValor": "entero",
+        "riesgo": 3.6,
+        "detecta": []
+      },
+      {
+        "id": 99,
+        "tamano": "pocos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "ausente_mayor",
+        "tipoValor": "entero",
+        "riesgo": 2.6,
+        "detecta": []
+      },
+      {
+        "id": 100,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_mayor",
+        "tipoValor": "entero",
+        "riesgo": 3,
+        "detecta": []
+      },
+      {
+        "id": 101,
+        "tamano": "vacia",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_mayor",
+        "tipoValor": "decimal",
+        "riesgo": 3.2,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 102,
+        "tamano": "uno",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_mayor",
+        "tipoValor": "decimal",
+        "riesgo": 4.3,
+        "detecta": []
+      },
+      {
+        "id": 103,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_mayor",
+        "tipoValor": "decimal",
+        "riesgo": 3.3,
+        "detecta": []
+      },
+      {
+        "id": 104,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "ausente_mayor",
+        "tipoValor": "decimal",
+        "riesgo": 2.9,
+        "detecta": []
+      },
+      {
+        "id": 105,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_mayor",
+        "tipoValor": "texto",
+        "riesgo": 5.5,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 106,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_mayor",
+        "tipoValor": "texto",
+        "riesgo": 5.8,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 107,
+        "tamano": "pocos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_mayor",
+        "tipoValor": "texto",
+        "riesgo": 5.2,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 108,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_mayor",
+        "tipoValor": "texto",
+        "riesgo": 5.2,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 109,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_mayor",
+        "tipoValor": "indefinido",
+        "riesgo": 6,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 110,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_mayor",
+        "tipoValor": "indefinido",
+        "riesgo": 6.3,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 111,
+        "tamano": "pocos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_mayor",
+        "tipoValor": "indefinido",
+        "riesgo": 5.7,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 112,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_mayor",
+        "tipoValor": "indefinido",
+        "riesgo": 5.3,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 113,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_mayor",
+        "tipoValor": "nan",
+        "riesgo": 5.5,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 114,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_mayor",
+        "tipoValor": "nan",
+        "riesgo": 5.8,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 115,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_mayor",
+        "tipoValor": "nan",
+        "riesgo": 4.8,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 116,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "ausente_mayor",
+        "tipoValor": "nan",
+        "riesgo": 4.8,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 117,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_mayor",
+        "tipoValor": "nulo",
+        "riesgo": 4.6,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 118,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_mayor",
+        "tipoValor": "nulo",
+        "riesgo": 4.9,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 119,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_mayor",
+        "tipoValor": "nulo",
+        "riesgo": 3.9,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 120,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_mayor",
+        "tipoValor": "nulo",
+        "riesgo": 3.9,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 121,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_entre",
+        "tipoValor": "entero",
+        "riesgo": 3,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 122,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_entre",
+        "tipoValor": "entero",
+        "riesgo": 3.3,
+        "detecta": []
+      },
+      {
+        "id": 123,
+        "tamano": "pocos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "ausente_entre",
+        "tipoValor": "entero",
+        "riesgo": 2.3,
+        "detecta": []
+      },
+      {
+        "id": 124,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_entre",
+        "tipoValor": "entero",
+        "riesgo": 2.7,
+        "detecta": []
+      },
+      {
+        "id": 125,
+        "tamano": "vacia",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_entre",
+        "tipoValor": "decimal",
+        "riesgo": 2.9,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 126,
+        "tamano": "uno",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_entre",
+        "tipoValor": "decimal",
+        "riesgo": 4,
+        "detecta": []
+      },
+      {
+        "id": 127,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_entre",
+        "tipoValor": "decimal",
+        "riesgo": 3,
+        "detecta": []
+      },
+      {
+        "id": 128,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "ausente_entre",
+        "tipoValor": "decimal",
+        "riesgo": 2.6,
+        "detecta": []
+      },
+      {
+        "id": 129,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_entre",
+        "tipoValor": "texto",
+        "riesgo": 5.2,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 130,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_entre",
+        "tipoValor": "texto",
+        "riesgo": 5.5,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 131,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_entre",
+        "tipoValor": "texto",
+        "riesgo": 4.9,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 132,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_entre",
+        "tipoValor": "texto",
+        "riesgo": 4.9,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 133,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_entre",
+        "tipoValor": "indefinido",
+        "riesgo": 5.7,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 134,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_entre",
+        "tipoValor": "indefinido",
+        "riesgo": 6,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 135,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_entre",
+        "tipoValor": "indefinido",
+        "riesgo": 5,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 136,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_entre",
+        "tipoValor": "indefinido",
+        "riesgo": 5,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 137,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_entre",
+        "tipoValor": "nan",
+        "riesgo": 5.2,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 138,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_entre",
+        "tipoValor": "nan",
+        "riesgo": 5.5,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 139,
+        "tamano": "pocos",
+        "orden": "ascendente",
+        "duplicados": "false",
+        "posicion": "ausente_entre",
+        "tipoValor": "nan",
+        "riesgo": 4.5,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 140,
+        "tamano": "muchos",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_entre",
+        "tipoValor": "nan",
+        "riesgo": 4.9,
+        "detecta": [
+          "f6-sin-numero"
+        ]
+      },
+      {
+        "id": 141,
+        "tamano": "vacia",
+        "orden": "ascendente",
+        "duplicados": "true",
+        "posicion": "ausente_entre",
+        "tipoValor": "nulo",
+        "riesgo": 4.3,
+        "detecta": [
+          "f3-sin-lista-vacia"
+        ]
+      },
+      {
+        "id": 142,
+        "tamano": "uno",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_entre",
+        "tipoValor": "nulo",
+        "riesgo": 4.6,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 143,
+        "tamano": "pocos",
+        "orden": "desordenada",
+        "duplicados": "true",
+        "posicion": "ausente_entre",
+        "tipoValor": "nulo",
+        "riesgo": 4,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      },
+      {
+        "id": 144,
+        "tamano": "muchos",
+        "orden": "desordenada",
+        "duplicados": "false",
+        "posicion": "ausente_entre",
+        "tipoValor": "nulo",
+        "riesgo": 3.6,
+        "detecta": [
+          "f5-sin-nulo"
+        ]
+      }
+    ]
+  }
+}

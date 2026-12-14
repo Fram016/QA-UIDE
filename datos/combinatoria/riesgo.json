@@ -1,0 +1,33 @@
+{
+  "_nota": "Supuestos míos: probabilidad (0 a 1) de que ese valor aparezca y cause un fallo, impacto (1 a 5) si falla. Riesgo del caso = suma de probabilidad x impacto de sus valores.",
+  "tamano": {
+    "vacia": { "probabilidad": 0.3, "impacto": 3 },
+    "uno": { "probabilidad": 0.4, "impacto": 4 },
+    "pocos": { "probabilidad": 0.2, "impacto": 3 },
+    "muchos": { "probabilidad": 0.2, "impacto": 3 }
+  },
+  "orden": {
+    "ascendente": { "probabilidad": 0.2, "impacto": 3 },
+    "desordenada": { "probabilidad": 0.3, "impacto": 2 }
+  },
+  "duplicados": {
+    "true": { "probabilidad": 0.3, "impacto": 2 },
+    "false": { "probabilidad": 0.1, "impacto": 2 }
+  },
+  "posicion": {
+    "primero": { "probabilidad": 0.4, "impacto": 4 },
+    "medio": { "probabilidad": 0.1, "impacto": 4 },
+    "ultimo": { "probabilidad": 0.5, "impacto": 4 },
+    "ausente_menor": { "probabilidad": 0.3, "impacto": 3 },
+    "ausente_mayor": { "probabilidad": 0.3, "impacto": 3 },
+    "ausente_entre": { "probabilidad": 0.2, "impacto": 3 }
+  },
+  "tipoValor": {
+    "entero": { "probabilidad": 0.1, "impacto": 3 },
+    "decimal": { "probabilidad": 0.2, "impacto": 3 },
+    "texto": { "probabilidad": 0.5, "impacto": 5 },
+    "indefinido": { "probabilidad": 0.6, "impacto": 5 },
+    "nan": { "probabilidad": 0.5, "impacto": 5 },
+    "nulo": { "probabilidad": 0.4, "impacto": 4 }
+  }
+}

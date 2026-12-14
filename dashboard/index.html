@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Dashboard QA - López Zambrano</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f3f5f8; color: #1d2733 }
+    header { background: #1f3b5c; color: white; padding: 16px 24px }
+    header h1 { margin: 0; font-size: 22px }
+    main { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 16px; padding: 16px }
+    section { background: white; border-radius: 8px; padding: 14px 16px; box-shadow: 0 1px 3px rgba(0,0,0,.12) }
+    h2 { font-size: 16px; margin: 0 0 8px }
+    table { border-collapse: collapse; width: 100%; font-size: 13px }
+    th, td { border: 1px solid #c9d2dc; padding: 4px 6px; text-align: left }
+    th { background: #e8eef5 }
+    .ok { color: #1b7f3b; font-weight: bold } .falló { color: #b3261e; font-weight: bold } .omitida { color: #8a6d00; font-weight: bold }
+    .nota { font-size: 12px; color: #5a6672 }
+  </style>
+</head>
+<body>
+  <header><h1>Dashboard de calidad: búsqueda binaria, framework y técnicas avanzadas</h1></header>
+  <main>
+    <section><h2>Pipeline (GitHub Actions, .github/workflows/pipeline.yml)</h2>
+      <ol><li>ESLint + SonarJS</li><li>Jasmine</li><li>Cobertura c8 (líneas ≥ 95 %, ramas ≥ 90 %)</li><li>Mutación Stryker (≥ 85 %)</li>
+        <li>Contrato Pact</li><li>Combinatoria ACTS + aprendizaje</li><li>Confiabilidad surpyval</li></ol>
+      <p class="nota">Si una etapa falla, las siguientes no corren. Resultado de cada corrida: pestaña Actions del repo.</p></section>
+    <section><h2>Mutación (StrykerJS)</h2><canvas id="mutacion"></canvas><p class="nota" id="mutacionNota"></p></section>
+    <section><h2>Cobertura vs fallos detectados</h2><canvas id="cobertura"></canvas></section>
+    <section><h2>Complejidad ciclomática por prueba e inestables</h2><canvas id="complejidad"></canvas><div id="inestables"></div><p class="nota" id="inestablesNota"></p></section>
+    <section><h2>Tiempo por prueba (las 8 más lentas, ms)</h2><canvas id="tiempos"></canvas></section>
+    <section><h2>Combinatoria: fallos detectados con ACTS t=2 y t=3</h2><canvas id="combinatoria"></canvas></section>
+    <section><h2>Priorización: APFD en fallos nuevos</h2><canvas id="apfd"></canvas><p class="nota" id="apfdNota"></p></section>
+    <section><h2>Codeless vs código: tiempo medio por corrida (s)</h2><canvas id="comparacion"></canvas><div id="comparacionTabla"></div></section>
+    <section><h2>Confiabilidad SYS1: fallas acumuladas</h2><canvas id="sys1"></canvas></section>
+    <section><h2>Confiabilidad por módulo</h2><div id="modulos"></div></section>
+  </main>
+  <script src="vendor/chart.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+{
+  "spec_dir": "spec",
+  "spec_files": ["legado.spec.js", "propiedades.spec.js", "busqueda.spec.js", "catalogo.spec.js"],
+  "env": { "random": true }
+}

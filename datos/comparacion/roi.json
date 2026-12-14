@@ -1,0 +1,12 @@
+{
+  "_nota": "Supuestos para estimar el ROI a 6 meses. Es una ESTIMACIÓN con supuestos míos, no una medición. Los tiempos de ejecución y los localizadores sí salen de reports/comparacion.json.",
+  "costoHoraUSD": 10,
+  "meses": 6,
+  "ejecucionesPorMes": 40,
+  "minutosPruebaManual": 6,
+  "cambiosUIporMes": 2,
+  "minutosPorLocalizador": 5,
+  "licenciaMensualUSD": { "codeless": 0, "jasmine": 0, "webdriver": 0 },
+  "_horasDesarrollo": "Horas para armar los 6 escenarios en cada herramienta: estimación mía como autor (referencial), no medida.",
+  "horasDesarrollo": { "codeless": 0.6, "jasmine": 0.75, "webdriver": 1.25 }
+}

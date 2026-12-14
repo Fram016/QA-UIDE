@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "testRunner": "jasmine",
+  "jasmineConfigFile": "spec/support/jasmine-todo.json",
+  "mutate": ["src/busqueda.js", "src/framework/*.js", "src/catalogo/*.js", "src/servicio.js", "src/cliente.js"],
+  "coverageAnalysis": "perTest",
+  "disableBail": true,
+  "concurrency": 2,
+  "reporters": ["clear-text", "json"],
+  "jsonReporter": { "fileName": "reports/mutacion-modulos.json" },
+  "timeoutMS": 5000
+}

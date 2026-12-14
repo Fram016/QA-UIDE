@@ -1,0 +1,145 @@
+# Corrida RED: pruebas del framework con src/framework/*.js vacíos (module.exports = {})
+# Comando: npx jasmine spec/framework/*.spec.js
+Randomized with seed 14179
+Started
+FFFFFFFFFFFFFFFFFF
+
+Failures:
+1) framework: integración avisa si falta una dependencia o hay un ciclo
+  Message:
+    Expected function to throw an exception with message 'No puedo construir: b', but it threw an exception with message 'ordenarModulos is not a function'.
+  Stack:
+        at <Jasmine>
+        at UserContext.<anonymous> (spec\framework\integracion.spec.js:26:39)
+        at <Jasmine>
+  Message:
+    Expected function to throw an exception with message 'No puedo construir: x, y', but it threw an exception with message 'ordenarModulos is not a function'.
+  Stack:
+        at <Jasmine>
+        at UserContext.<anonymous> (spec\framework\integracion.spec.js:27:42)
+        at <Jasmine>
+
+2) framework: integración ordena los módulos según sus dependencias aunque vengan desordenados
+  Message:
+    TypeError: ordenarModulos is not a function
+  Stack:
+        at UserContext.<anonymous> (spec\framework\integracion.spec.js:10:12)
+        at <Jasmine>
+
+3) framework: integración me deja reemplazar un módulo por un doble (por ejemplo un espía)
+  Message:
+    TypeError: construir is not a function
+  Stack:
+        at UserContext.<anonymous> (spec\framework\integracion.spec.js:19:24)
+        at <Jasmine>
+
+4) framework: integración construye cada módulo pasándole solo lo que requiere
+  Message:
+    TypeError: construir is not a function
+  Stack:
+        at UserContext.<anonymous> (spec\framework\integracion.spec.js:14:24)
+        at <Jasmine>
+
+5) framework: espías compara argumentos por contenido, no por referencia
+  Message:
+    TypeError: crearEspia is not a function
+  Stack:
+        at UserContext.<anonymous> (spec\framework\espias.spec.js:15:19)
+        at <Jasmine>
+
+6) framework: espías sin configurar usa la implementación que le paso
+  Message:
+    TypeError: crearEspia is not a function
+  Stack:
+        at UserContext.<anonymous> (spec\framework\espias.spec.js:32:19)
+        at <Jasmine>
+
+7) framework: espías devuelve valores en secuencia y luego cae al valor fijo
+  Message:
+    TypeError: crearEspia is not a function
+  Stack:
+        at UserContext.<anonymous> (spec\framework\espias.spec.js:27:19)
+        at <Jasmine>
+
+8) framework: espías resuelve promesas (async)
+  Message:
+    TypeError: crearEspia is not a function
+  Stack:
+        at UserContext.<anonymous> (spec\framework\espias.spec.js:42:19)
+        at <Jasmine>
+
+9) framework: espías lanza el error que le digo
+  Message:
+    TypeError: crearEspia is not a function
+  Stack:
+        at UserContext.<anonymous> (spec\framework\espias.spec.js:37:19)
+        at <Jasmine>
+
+10) framework: espías espía un método real, lo deja funcionar y luego lo restaura
+  Message:
+    TypeError: espiarMetodo is not a function
+  Stack:
+        at UserContext.<anonymous> (spec\framework\espias.spec.js:54:19)
+        at <Jasmine>
+
+11) framework: espías rechaza promesas (async)
+  Message:
+    TypeError: crearEspia is not a function
+  Stack:
+        at UserContext.<anonymous> (spec\framework\espias.spec.js:47:19)
+        at <Jasmine>
+
+12) framework: espías guarda cada llamada con sus argumentos
+  Message:
+    TypeError: crearEspia is not a function
+  Stack:
+        at UserContext.<anonymous> (spec\framework\espias.spec.js:6:19)
+        at <Jasmine>
+
+13) framework: espías devuelve un valor fijo
+  Message:
+    TypeError: crearEspia is not a function
+  Stack:
+        at UserContext.<anonymous> (spec\framework\espias.spec.js:21:19)
+        at <Jasmine>
+
+14) framework: generación por tipos con la semilla 2026 siempre salen los mismos casos
+  Message:
+    TypeError: crearEspia is not a function
+  Stack:
+        at UserContext.<anonymous> (spec\framework\generacion.spec.js:43:17)
+        at <Jasmine>
+
+15) framework: generación por tipos registra 1 prueba de válidos y 1 por cada valor inválido (3 de lista + 4 de número)
+  Message:
+    TypeError: crearEspia is not a function
+  Stack:
+        at registrar (spec\framework\generacion.spec.js:7:19)
+        at UserContext.<anonymous> (spec\framework\generacion.spec.js:21:21)
+        at <Jasmine>
+
+16) framework: generación por tipos en los inválidos cambia un solo parámetro y deja el resto con un valor válido
+  Message:
+    TypeError: crearEspia is not a function
+  Stack:
+        at UserContext.<anonymous> (spec\framework\generacion.spec.js:56:21)
+        at <Jasmine>
+
+17) framework: generación por tipos los válidos son 100 y respetan el tipo (lista ordenada y enteros de -50 a 50)
+  Message:
+    TypeError: crearEspia is not a function
+  Stack:
+        at UserContext.<anonymous> (spec\framework\generacion.spec.js:29:21)
+        at <Jasmine>
+
+18) framework: generación por tipos la prueba de válidos falla si la regla no se cumple
+  Message:
+    TypeError: crearEspia is not a function
+  Stack:
+        at registrar (spec\framework\generacion.spec.js:7:19)
+        at UserContext.<anonymous> (spec\framework\generacion.spec.js:51:20)
+        at <Jasmine>
+
+18 specs, 18 failures
+Finished in 0.009 seconds
+Randomized with seed 14179 (jasmine --random=true --seed=14179)

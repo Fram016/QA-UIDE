@@ -1,0 +1,5 @@
+{
+  "spec_dir": "spec",
+  "spec_files": ["contrato/consumidor.spec.js", "contrato/proveedor.spec.js"],
+  "env": { "random": false }
+}

@@ -1,0 +1,7 @@
+{
+  "_nota": "Patrón de uso (perfil operacional) SUPUESTO: de cada 100 operaciones del sistema, qué fracción pasa por cada módulo. La búsqueda la usan el catálogo y el servicio, por eso es la que más se usa.",
+  "busqueda": 0.45,
+  "catalogo": 0.25,
+  "servicio": 0.2,
+  "framework": 0.1
+}

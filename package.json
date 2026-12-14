@@ -1,0 +1,43 @@
+{
+  "name": "qa-uide",
+  "version": "1.0.0",
+  "description": "Evaluación en contacto con el docente - QA (López Zambrano Francisco Alfredo)",
+  "scripts": {
+    "test": "jasmine --config=spec/support/jasmine.json",
+    "lint": "eslint .",
+    "test:cobertura": "c8 --check-coverage --lines=95 --branches=90 --reporter=text --reporter=html --reporter=json-summary --include=src/** --exclude=src/busquedaOriginal.js jasmine --config=spec/support/jasmine.json",
+    "test:mutacion": "stryker run stryker-legado.conf.json && stryker run stryker.conf.json",
+    "test:contrato": "jasmine --config=spec/support/jasmine-contrato.json",
+    "test:inestable": "jasmine --config=spec/support/jasmine-inestable.json",
+    "test:flaky": "flakeradar run -n 10 -r reports/tmp/junit.xml -- jasmine --config=spec/support/jasmine.json --reporter=./scripts/reporteJunit.js",
+    "test:flaky:demo": "flakeradar run -n 10 -r reports/tmp/junit.xml -- jasmine --config=spec/support/jasmine-inestable.json --reporter=./scripts/reporteJunit.js",
+    "metricas": "node scripts/metricas.js",
+    "combinatoria": "node scripts/combinatoria.js",
+    "medir": "node scripts/medir.js",
+    "historial": "stryker run stryker-modulos.conf.json && node scripts/historialModulos.js",
+    "pipeline": "npm run lint && npm test && npm run test:cobertura && stryker run stryker.conf.json && npm run test:contrato && npm run combinatoria && python analisis/aprendizaje.py && python analisis/confiabilidad.py",
+    "dashboard": "node scripts/servirDashboard.js"
+  },
+  "author": "López Zambrano Francisco Alfredo",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@pact-foundation/pact": "^17.1.4",
+    "@stryker-mutator/core": "^10.1.1",
+    "@stryker-mutator/jasmine-runner": "^10.1.1",
+    "c8": "^12.0.0",
+    "chart.js": "^4.6.3",
+    "eslint": "^10.17.0",
+    "eslint-plugin-sonarjs": "^4.2.3",
+    "fast-check": "^4.11.0",
+    "flakeradar": "^0.1.0",
+    "jasmine": "^5.13.0",
+    "jasmine-reporters": "^2.5.2",
+    "jsdom": "^31.2.0",
+    "selenium-side-runner": "^4.0.13",
+    "selenium-webdriver": "^4.51.0",
+    "typhonjs-escomplex": "^0.1.0"
+  },
+  "private": true
+}

@@ -1,0 +1,70 @@
+# Este es EL pipeline: GitHub Actions corre cada etapa en orden en cada push y si una falla, las que siguen no corren (esa es la compuerta).
+# La etapa sin código (Selenium IDE) la dejo solo local: npm run medir, porque necesita Chrome y la página levantada.
+name: pipeline
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      # ACTS es un .jar, así que necesito Java
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - run: npm ci
+      - run: pip install -r analisis/requirements.txt
+
+      # ACTS Basic es gratis en la página del NIST; si no baja, combinatoria.js usa el CSV que ya generó ACTS
+      - name: Descargar ACTS Basic
+        run: |
+          mkdir -p herramientas
+          curl -sL -o herramientas/acts.jar "https://csrc.nist.gov/csrc/media/Projects/automated-combinatorial-testing-for-software/documents/acts_basic_1.0%203.jar" || true
+
+      - name: 1. Análisis estático (ESLint + SonarJS)
+        run: npm run lint
+
+      - name: 2. Pruebas unitarias (Jasmine)
+        run: npm test
+
+      # Compuerta: líneas >= 95 % y ramas >= 90 % (van en el script de package.json)
+      - name: 3. Cobertura (c8/Istanbul)
+        run: npm run test:cobertura
+
+      # Compuerta: el "break": 85 de stryker.conf.json hace fallar la etapa si el score baja de 85 %
+      - name: 4. Mutación (StrykerJS)
+        run: npx stryker run stryker.conf.json
+
+      - name: 5. Contrato (Pact)
+        run: npm run test:contrato
+
+      - name: 6. Combinatoria (ACTS) + aprendizaje (scikit-learn)
+        run: |
+          npm run combinatoria
+          python analisis/aprendizaje.py
+
+      - name: 7. Predicción de confiabilidad (surpyval GO + MO)
+        run: python analisis/confiabilidad.py
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reportes
+          path: |
+            reports/*.json
+            !reports/mutacion-*.json

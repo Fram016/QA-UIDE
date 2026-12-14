@@ -1,0 +1,142 @@
+{
+  "repeticiones": 30,
+  "tiempos": {
+    "codeless": [
+      5561,
+      5533,
+      5610,
+      5696,
+      5624,
+      5567,
+      5844,
+      5587,
+      5782,
+      5996,
+      6242,
+      6863,
+      5960,
+      5596,
+      5741,
+      5672,
+      5603,
+      6535,
+      5581,
+      5662,
+      5616,
+      5749,
+      5823,
+      5878,
+      5627,
+      5741,
+      5652,
+      5681,
+      5768,
+      5691
+    ],
+    "jasmine": [
+      1070,
+      1027,
+      1086,
+      1101,
+      1047,
+      1067,
+      1240,
+      1110,
+      1090,
+      1072,
+      1053,
+      1105,
+      1079,
+      1058,
+      1080,
+      1262,
+      1046,
+      1122,
+      1078,
+      1045,
+      1074,
+      1085,
+      1034,
+      1089,
+      1147,
+      1063,
+      1086,
+      1120,
+      1057,
+      1090
+    ],
+    "webdriver": [
+      1475,
+      1460,
+      1510,
+      1467,
+      1422,
+      1533,
+      1482,
+      1510,
+      1502,
+      1484,
+      1452,
+      1553,
+      1516,
+      1460,
+      1560,
+      1532,
+      1479,
+      1467,
+      1460,
+      1423,
+      1515,
+      1515,
+      1575,
+      1520,
+      1513,
+      1467,
+      1561,
+      1468,
+      1464,
+      1551
+    ]
+  },
+  "corridasFallidasSinFallo": {
+    "codeless": 0,
+    "jasmine": 0,
+    "webdriver": 0
+  },
+  "deteccion": {
+    "w1-posicion-mas-uno": {
+      "codeless": true,
+      "jasmine": true,
+      "webdriver": true
+    },
+    "w2-lista-sin-numeros": {
+      "codeless": true,
+      "jasmine": true,
+      "webdriver": true
+    },
+    "w3-vacia-mal": {
+      "codeless": true,
+      "jasmine": true,
+      "webdriver": true
+    },
+    "w4-sin-no-encontrado": {
+      "codeless": true,
+      "jasmine": true,
+      "webdriver": true
+    }
+  },
+  "mantenibilidad": {
+    "codeless": {
+      "lineas": 297,
+      "lineasConLocalizadorResultado": 6
+    },
+    "jasmine": {
+      "lineas": 59,
+      "lineasConLocalizadorResultado": 1
+    },
+    "webdriver": {
+      "lineas": 62,
+      "lineasConLocalizadorResultado": 1
+    }
+  }
+}

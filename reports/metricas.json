@@ -1,0 +1,512 @@
+{
+  "fecha": "2026-12-14T01:43:55.002Z",
+  "complejidadPorPrueba": [
+    {
+      "archivo": "spec/legado.spec.js",
+      "prueba": "CP-01 valor en el medio",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/legado.spec.js",
+      "prueba": "CP-02 valor ausente devuelve -1",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/legado.spec.js",
+      "prueba": "CP-03 valor ultimo",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/legado.spec.js",
+      "prueba": "CP-04 valor que no es lista",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/legado.spec.js",
+      "prueba": "CP-05 no hay nada en el arreglo",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/legado.spec.js",
+      "prueba": "CP-06 envia {}",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/legado.spec.js",
+      "prueba": "CP-07 envia texto",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/legado.spec.js",
+      "prueba": "CP-08 envia null",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/legado.spec.js",
+      "prueba": "conjunto1 CP-01 valor en el medio",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/legado.spec.js",
+      "prueba": "conjunto2 CP-02 valor ausente",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/legado.spec.js",
+      "prueba": "conjunto2 CP-03 primer elemento, rama menor",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/legado.spec.js",
+      "prueba": "conjunto2 CP-04 último elemento, rama mayor",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/legado.spec.js",
+      "prueba": "conjunto2 CP-05 lista vacía",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/legado.spec.js",
+      "prueba": "conjunto2 CP-06 no es lista",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/legado.spec.js",
+      "prueba": "conjunto2 CP-07 valor nulo",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/propiedades.spec.js",
+      "prueba": "si el valor está en la lista, la posición devuelta lo tiene",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/propiedades.spec.js",
+      "prueba": "si el valor no está, devuelve -1",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/propiedades.spec.js",
+      "prueba": "con un valor raro (undefined, NaN, texto, decimal) siempre responde y no se traba",
+      "ciclomatica": 3
+    },
+    {
+      "archivo": "spec/propiedades.spec.js",
+      "prueba": "fast-check encuentra el bucle infinito del original",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/catalogo.spec.js",
+      "prueba": "con un repositorio falso (espía) la tienda usa lo que devuelve el doble",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/framework/espias.spec.js",
+      "prueba": "guarda cada llamada con sus argumentos",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/framework/espias.spec.js",
+      "prueba": "compara argumentos por contenido, no por referencia",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/framework/espias.spec.js",
+      "prueba": "devuelve un valor fijo",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/framework/espias.spec.js",
+      "prueba": "devuelve valores en secuencia y luego cae al valor fijo",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/framework/espias.spec.js",
+      "prueba": "sin configurar usa la implementación que le paso",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/framework/espias.spec.js",
+      "prueba": "lanza el error que le digo",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/framework/espias.spec.js",
+      "prueba": "resuelve promesas (async)",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/framework/espias.spec.js",
+      "prueba": "rechaza promesas (async)",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/framework/espias.spec.js",
+      "prueba": "espía un método real, lo deja funcionar y luego lo restaura",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/framework/generacion.spec.js",
+      "prueba": "registra 1 prueba de válidos y 1 por cada valor inválido (3 de lista + 4 de número)",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/framework/generacion.spec.js",
+      "prueba": "los válidos son 100 y respetan el tipo (lista ordenada y enteros de -50 a 50)",
+      "ciclomatica": 4
+    },
+    {
+      "archivo": "spec/framework/generacion.spec.js",
+      "prueba": "con la semilla 2026 siempre salen los mismos casos",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/framework/generacion.spec.js",
+      "prueba": "la prueba de válidos falla si la regla no se cumple",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/framework/generacion.spec.js",
+      "prueba": "en los inválidos cambia un solo parámetro y deja el resto con un valor válido",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/framework/integracion.spec.js",
+      "prueba": "ordena los módulos según sus dependencias aunque vengan desordenados",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/framework/integracion.spec.js",
+      "prueba": "construye cada módulo pasándole solo lo que requiere",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/framework/integracion.spec.js",
+      "prueba": "me deja reemplazar un módulo por un doble (por ejemplo un espía)",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "spec/framework/integracion.spec.js",
+      "prueba": "avisa si falta una dependencia o hay un ciclo",
+      "ciclomatica": 1
+    }
+  ],
+  "inestables": {
+    "herramienta": "flakeradar",
+    "repeticiones": 10,
+    "suitePrincipal": {
+      "pruebas": 52,
+      "corridas": 10,
+      "inestables": []
+    },
+    "demo": {
+      "pruebas": 2,
+      "corridas": 10,
+      "inestables": [
+        {
+          "nombre": "demo inestable inestable: depende de Math.random",
+          "pasadas": 5,
+          "fallas": 5
+        }
+      ]
+    }
+  },
+  "tiempos": [
+    {
+      "nombre": "propiedades de la búsqueda original (AA2) fast-check encuentra el bucle infinito del original",
+      "ms": 2018
+    },
+    {
+      "nombre": "framework: generación por tipos los válidos son 100 y respetan el tipo (lista ordenada y enteros de -50 a 50)",
+      "ms": 7
+    },
+    {
+      "nombre": "propiedades de la búsqueda corregida con un valor raro (undefined, NaN, texto, decimal) siempre responde y no se traba",
+      "ms": 6
+    },
+    {
+      "nombre": "framework: generación por tipos con la semilla 2026 siempre salen los mismos casos",
+      "ms": 5
+    },
+    {
+      "nombre": "framework: espías devuelve valores en secuencia y luego cae al valor fijo",
+      "ms": 2
+    },
+    {
+      "nombre": "framework: generación por tipos la prueba de válidos falla si la regla no se cumple",
+      "ms": 2
+    },
+    {
+      "nombre": "propiedades de la búsqueda corregida si el valor no está, devuelve -1",
+      "ms": 2
+    },
+    {
+      "nombre": "propiedades de la búsqueda corregida si el valor está en la lista, la posición devuelta lo tiene",
+      "ms": 2
+    },
+    {
+      "nombre": "framework: espías rechaza promesas (async)",
+      "ms": 1
+    },
+    {
+      "nombre": "framework: generación por tipos registra 1 prueba de válidos y 1 por cada valor inválido (3 de lista + 4 de número)",
+      "ms": 1
+    },
+    {
+      "nombre": "framework: integración avisa si falta una dependencia o hay un ciclo",
+      "ms": 1
+    },
+    {
+      "nombre": "busqueda generada por tipos busqueda: casos válidos generados por tipo",
+      "ms": 1
+    },
+    {
+      "nombre": "busqueda generada por tipos busqueda: rechaza undefined en el parámetro 2",
+      "ms": 1
+    },
+    {
+      "nombre": "legado AA2 conjunto2 CP-03 primer elemento, rama menor",
+      "ms": 0
+    },
+    {
+      "nombre": "legado AA2 conjunto2 CP-04 último elemento, rama mayor",
+      "ms": 0
+    },
+    {
+      "nombre": "legado AA2 conjunto2 CP-06 no es lista",
+      "ms": 0
+    },
+    {
+      "nombre": "legado AA2 conjunto2 CP-05 lista vacía",
+      "ms": 0
+    },
+    {
+      "nombre": "legado AA2 conjunto2 CP-07 valor nulo",
+      "ms": 0
+    },
+    {
+      "nombre": "legado AA2 conjunto1 CP-01 valor en el medio",
+      "ms": 0
+    },
+    {
+      "nombre": "legado AA2 conjunto2 CP-02 valor ausente",
+      "ms": 0
+    },
+    {
+      "nombre": "framework: espías sin configurar usa la implementación que le paso",
+      "ms": 0
+    },
+    {
+      "nombre": "framework: espías devuelve un valor fijo",
+      "ms": 0
+    },
+    {
+      "nombre": "framework: espías espía un método real, lo deja funcionar y luego lo restaura",
+      "ms": 0
+    },
+    {
+      "nombre": "framework: espías compara argumentos por contenido, no por referencia",
+      "ms": 0
+    },
+    {
+      "nombre": "framework: espías guarda cada llamada con sus argumentos",
+      "ms": 0
+    },
+    {
+      "nombre": "framework: espías lanza el error que le digo",
+      "ms": 0
+    },
+    {
+      "nombre": "framework: espías resuelve promesas (async)",
+      "ms": 0
+    },
+    {
+      "nombre": "framework: generación por tipos en los inválidos cambia un solo parámetro y deja el resto con un valor válido",
+      "ms": 0
+    },
+    {
+      "nombre": "framework: integración me deja reemplazar un módulo por un doble (por ejemplo un espía)",
+      "ms": 0
+    },
+    {
+      "nombre": "framework: integración ordena los módulos según sus dependencias aunque vengan desordenados",
+      "ms": 0
+    },
+    {
+      "nombre": "framework: integración construye cada módulo pasándole solo lo que requiere",
+      "ms": 0
+    },
+    {
+      "nombre": "busqueda generada por tipos busqueda: rechaza null en el parámetro 1",
+      "ms": 0
+    },
+    {
+      "nombre": "busqueda generada por tipos busqueda: rechaza null en el parámetro 2",
+      "ms": 0
+    },
+    {
+      "nombre": "busqueda generada por tipos busqueda: rechaza 5 en el parámetro 1",
+      "ms": 0
+    },
+    {
+      "nombre": "busqueda generada por tipos busqueda: rechaza texto en el parámetro 2",
+      "ms": 0
+    },
+    {
+      "nombre": "busqueda generada por tipos busqueda: rechaza texto en el parámetro 1",
+      "ms": 0
+    },
+    {
+      "nombre": "busqueda generada por tipos busqueda: rechaza NaN en el parámetro 2",
+      "ms": 0
+    },
+    {
+      "nombre": "legado AA1 CP-08 envia null",
+      "ms": 0
+    },
+    {
+      "nombre": "legado AA1 CP-02 valor ausente devuelve -1",
+      "ms": 0
+    },
+    {
+      "nombre": "legado AA1 CP-07 envia texto",
+      "ms": 0
+    },
+    {
+      "nombre": "legado AA1 CP-01 valor en el medio",
+      "ms": 0
+    },
+    {
+      "nombre": "legado AA1 CP-04 valor que no es lista",
+      "ms": 0
+    },
+    {
+      "nombre": "legado AA1 CP-03 valor ultimo",
+      "ms": 0
+    },
+    {
+      "nombre": "legado AA1 CP-06 envia {}",
+      "ms": 0
+    },
+    {
+      "nombre": "legado AA1 CP-05 no hay nada en el arreglo",
+      "ms": 0
+    },
+    {
+      "nombre": "integración del catálogo tienda: un código en texto da null y no se traba",
+      "ms": 0
+    },
+    {
+      "nombre": "integración del catálogo indice: devuelve -1 si el código no existe",
+      "ms": 0
+    },
+    {
+      "nombre": "integración del catálogo indice: encuentra la posición de un código",
+      "ms": 0
+    },
+    {
+      "nombre": "integración del catálogo tienda: obtiene el producto completo",
+      "ms": 0
+    },
+    {
+      "nombre": "integración del catálogo tienda: un código que no existe da null",
+      "ms": 0
+    },
+    {
+      "nombre": "integración del catálogo repositorio: lista los productos ordenados por código",
+      "ms": 0
+    },
+    {
+      "nombre": "integración del catálogo con un repositorio falso (espía) la tienda usa lo que devuelve el doble",
+      "ms": 0
+    }
+  ],
+  "coberturaVsDefectos": {
+    "fallosSembrados": 7,
+    "filas": [
+      {
+        "subconjunto": "AA2 conjunto 1 (un caso)",
+        "lineas": 68.51,
+        "ramas": 25,
+        "fallosDetectados": 1,
+        "cuales": [
+          "f2-posicion-mas-uno.js"
+        ]
+      },
+      {
+        "subconjunto": "AA2 conjunto 2",
+        "lineas": 96.29,
+        "ramas": 93.75,
+        "fallosDetectados": 6,
+        "cuales": [
+          "f1-while-menor.js",
+          "f2-posicion-mas-uno.js",
+          "f3-sin-lista-vacia.js",
+          "f4-fin-corto.js",
+          "f5-sin-nulo.js",
+          "f7-direccion-invertida.js"
+        ]
+      },
+      {
+        "subconjunto": "legado AA1 + AA2",
+        "lineas": 96.29,
+        "ramas": 93.75,
+        "fallosDetectados": 6,
+        "cuales": [
+          "f1-while-menor.js",
+          "f2-posicion-mas-uno.js",
+          "f3-sin-lista-vacia.js",
+          "f4-fin-corto.js",
+          "f5-sin-nulo.js",
+          "f7-direccion-invertida.js"
+        ]
+      },
+      {
+        "subconjunto": "solo propiedades",
+        "lineas": 88.88,
+        "ramas": 76.92,
+        "fallosDetectados": 4,
+        "cuales": [
+          "f1-while-menor.js",
+          "f2-posicion-mas-uno.js",
+          "f4-fin-corto.js",
+          "f7-direccion-invertida.js"
+        ]
+      },
+      {
+        "subconjunto": "solo generadas por tipos",
+        "lineas": 100,
+        "ramas": 100,
+        "fallosDetectados": 6,
+        "cuales": [
+          "f1-while-menor.js",
+          "f2-posicion-mas-uno.js",
+          "f3-sin-lista-vacia.js",
+          "f4-fin-corto.js",
+          "f6-sin-numero.js",
+          "f7-direccion-invertida.js"
+        ]
+      },
+      {
+        "subconjunto": "completa",
+        "lineas": 100,
+        "ramas": 100,
+        "fallosDetectados": 7,
+        "cuales": [
+          "f1-while-menor.js",
+          "f2-posicion-mas-uno.js",
+          "f3-sin-lista-vacia.js",
+          "f4-fin-corto.js",
+          "f5-sin-nulo.js",
+          "f6-sin-numero.js",
+          "f7-direccion-invertida.js"
+        ]
+      }
+    ],
+    "pearsonRamas": 0.9784887912918684,
+    "spearmanRamas": 0.9066928292470475,
+    "pearsonLineas": 0.9825191435697381,
+    "spearmanLineas": 0.9066928292470475
+  }
+}

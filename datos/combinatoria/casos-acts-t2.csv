@@ -1,0 +1,43 @@
+# ACTS Test Suite Generation: Sat Dec 12 22:21:37 COT 2026
+#  '*' represents don't care value 
+# Degree of interaction coverage: 2
+# Number of parameters: 5
+# Maximum number of values per parameter: 6
+# Number of configurations: 36
+tamano,orden,duplicados,posicion,tipoValor
+uno,desordenada,false,primero,entero
+pocos,ascendente,true,primero,decimal
+muchos,desordenada,true,primero,texto
+vacia,ascendente,false,primero,indefinido
+uno,ascendente,true,primero,nan
+pocos,desordenada,false,primero,nulo
+muchos,ascendente,true,medio,entero
+vacia,desordenada,false,medio,decimal
+uno,ascendente,false,medio,texto
+pocos,desordenada,true,medio,indefinido
+muchos,desordenada,false,medio,nan
+vacia,ascendente,true,medio,nulo
+pocos,desordenada,false,ultimo,entero
+muchos,ascendente,true,ultimo,decimal
+vacia,desordenada,false,ultimo,texto
+uno,ascendente,false,ultimo,indefinido
+pocos,desordenada,true,ultimo,nan
+muchos,desordenada,true,ultimo,nulo
+vacia,desordenada,false,ausente_menor,entero
+uno,ascendente,true,ausente_menor,decimal
+pocos,desordenada,false,ausente_menor,texto
+muchos,ascendente,true,ausente_menor,indefinido
+vacia,ascendente,false,ausente_menor,nan
+uno,desordenada,false,ausente_menor,nulo
+pocos,desordenada,false,ausente_mayor,entero
+muchos,ascendente,true,ausente_mayor,decimal
+vacia,desordenada,true,ausente_mayor,texto
+uno,desordenada,true,ausente_mayor,indefinido
+uno,ascendente,true,ausente_mayor,nan
+uno,ascendente,false,ausente_mayor,nulo
+pocos,desordenada,false,ausente_entre,entero
+muchos,ascendente,true,ausente_entre,decimal
+vacia,ascendente,true,ausente_entre,texto
+uno,desordenada,true,ausente_entre,indefinido
+muchos,desordenada,true,ausente_entre,nan
+uno,desordenada,true,ausente_entre,nulo

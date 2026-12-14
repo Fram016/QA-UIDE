@@ -1,0 +1,26 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "testRunner": "jasmine",
+  "jasmineConfigFile": "spec/support/jasmine-busqueda.json",
+  "mutate": [
+    "src/busqueda.js"
+  ],
+  "coverageAnalysis": "perTest",
+  "reporters": [
+    "clear-text",
+    "json",
+    "html"
+  ],
+  "jsonReporter": {
+    "fileName": "reports/mutacion-completa.json"
+  },
+  "htmlReporter": {
+    "fileName": "reports/mutacion-completa.html"
+  },
+  "timeoutMS": 3000,
+  "thresholds": {
+    "high": 90,
+    "low": 80,
+    "break": 85
+  }
+}

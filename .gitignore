@@ -1,0 +1,12 @@
+node_modules/
+coverage/
+.stryker-tmp/
+reports/tmp/
+.venv/
+__pycache__/
+reports/mutacion-*.html
+reports/mutacion-*.json
+herramientas/*.jar
+# ACTS deja estos archivos donde se corre
+acts.log*
+LastOpenedFiles.xml

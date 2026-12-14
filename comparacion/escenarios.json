@@ -1,0 +1,38 @@
+[
+  {
+    "nombre": "valor en el medio",
+    "lista": "1,3,5,7,9",
+    "valor": "5",
+    "esperado": "Posición: 2"
+  },
+  {
+    "nombre": "primer elemento",
+    "lista": "1,3,5,7,9",
+    "valor": "1",
+    "esperado": "Posición: 0"
+  },
+  {
+    "nombre": "último elemento",
+    "lista": "1,3,5,7,9",
+    "valor": "9",
+    "esperado": "Posición: 4"
+  },
+  {
+    "nombre": "valor ausente",
+    "lista": "1,3,5,7,9",
+    "valor": "4",
+    "esperado": "No encontrado"
+  },
+  {
+    "nombre": "lista vacía",
+    "lista": "",
+    "valor": "3",
+    "esperado": "Lista vacia"
+  },
+  {
+    "nombre": "valor en texto",
+    "lista": "1,3,5,7,9",
+    "valor": "abc",
+    "esperado": "El valor debe ser un numero"
+  }
+]

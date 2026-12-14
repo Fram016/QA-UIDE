@@ -1,0 +1,9 @@
+[System]
+Name: busqueda_binaria
+
+[Parameter]
+tamano (enum) : vacia, uno, pocos, muchos
+orden (enum) : ascendente, desordenada
+duplicados (boolean) : true, false
+posicion (enum) : primero, medio, ultimo, ausente_menor, ausente_mayor, ausente_entre
+tipoValor (enum) : entero, decimal, texto, indefinido, nan, nulo

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Búsqueda binaria</title>
+  <style>body { font-family: Arial, sans-serif; max-width: 480px; margin: 40px auto } label { display: block; margin: 8px 0 }</style>
+</head>
+<body>
+  <h1>Búsqueda binaria</h1>
+  <label>Lista ordenada (separada por comas) <input id="lista"></label>
+  <label>Valor a buscar <input id="valor"></label>
+  <button id="buscar">Buscar</button>
+  <p id="resultado"></p>
+  <!-- Truco: busqueda.js es de Node (module.exports), así que antes le doy un objeto module -->
+  <script>var module = {}</script>
+  <script src="busqueda.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,297 @@
+{
+  "id": "busqueda-web",
+  "version": "2.0",
+  "name": "busqueda-web",
+  "url": "http://localhost:5173",
+  "tests": [
+    {
+      "id": "t1",
+      "name": "valor en el medio",
+      "commands": [
+        {
+          "id": "c1",
+          "comment": "",
+          "command": "open",
+          "target": "/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c2",
+          "comment": "",
+          "command": "type",
+          "target": "id=lista",
+          "targets": [],
+          "value": "1,3,5,7,9"
+        },
+        {
+          "id": "c3",
+          "comment": "",
+          "command": "type",
+          "target": "id=valor",
+          "targets": [],
+          "value": "5"
+        },
+        {
+          "id": "c4",
+          "comment": "",
+          "command": "click",
+          "target": "id=buscar",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c5",
+          "comment": "",
+          "command": "assertText",
+          "target": "id=resultado",
+          "targets": [],
+          "value": "Posición: 2"
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "name": "primer elemento",
+      "commands": [
+        {
+          "id": "c6",
+          "comment": "",
+          "command": "open",
+          "target": "/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c7",
+          "comment": "",
+          "command": "type",
+          "target": "id=lista",
+          "targets": [],
+          "value": "1,3,5,7,9"
+        },
+        {
+          "id": "c8",
+          "comment": "",
+          "command": "type",
+          "target": "id=valor",
+          "targets": [],
+          "value": "1"
+        },
+        {
+          "id": "c9",
+          "comment": "",
+          "command": "click",
+          "target": "id=buscar",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c10",
+          "comment": "",
+          "command": "assertText",
+          "target": "id=resultado",
+          "targets": [],
+          "value": "Posición: 0"
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "name": "último elemento",
+      "commands": [
+        {
+          "id": "c11",
+          "comment": "",
+          "command": "open",
+          "target": "/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c12",
+          "comment": "",
+          "command": "type",
+          "target": "id=lista",
+          "targets": [],
+          "value": "1,3,5,7,9"
+        },
+        {
+          "id": "c13",
+          "comment": "",
+          "command": "type",
+          "target": "id=valor",
+          "targets": [],
+          "value": "9"
+        },
+        {
+          "id": "c14",
+          "comment": "",
+          "command": "click",
+          "target": "id=buscar",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c15",
+          "comment": "",
+          "command": "assertText",
+          "target": "id=resultado",
+          "targets": [],
+          "value": "Posición: 4"
+        }
+      ]
+    },
+    {
+      "id": "t4",
+      "name": "valor ausente",
+      "commands": [
+        {
+          "id": "c16",
+          "comment": "",
+          "command": "open",
+          "target": "/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c17",
+          "comment": "",
+          "command": "type",
+          "target": "id=lista",
+          "targets": [],
+          "value": "1,3,5,7,9"
+        },
+        {
+          "id": "c18",
+          "comment": "",
+          "command": "type",
+          "target": "id=valor",
+          "targets": [],
+          "value": "4"
+        },
+        {
+          "id": "c19",
+          "comment": "",
+          "command": "click",
+          "target": "id=buscar",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c20",
+          "comment": "",
+          "command": "assertText",
+          "target": "id=resultado",
+          "targets": [],
+          "value": "No encontrado"
+        }
+      ]
+    },
+    {
+      "id": "t5",
+      "name": "lista vacía",
+      "commands": [
+        {
+          "id": "c21",
+          "comment": "",
+          "command": "open",
+          "target": "/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c22",
+          "comment": "",
+          "command": "type",
+          "target": "id=valor",
+          "targets": [],
+          "value": "3"
+        },
+        {
+          "id": "c23",
+          "comment": "",
+          "command": "click",
+          "target": "id=buscar",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c24",
+          "comment": "",
+          "command": "assertText",
+          "target": "id=resultado",
+          "targets": [],
+          "value": "Lista vacia"
+        }
+      ]
+    },
+    {
+      "id": "t6",
+      "name": "valor en texto",
+      "commands": [
+        {
+          "id": "c25",
+          "comment": "",
+          "command": "open",
+          "target": "/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c26",
+          "comment": "",
+          "command": "type",
+          "target": "id=lista",
+          "targets": [],
+          "value": "1,3,5,7,9"
+        },
+        {
+          "id": "c27",
+          "comment": "",
+          "command": "type",
+          "target": "id=valor",
+          "targets": [],
+          "value": "abc"
+        },
+        {
+          "id": "c28",
+          "comment": "",
+          "command": "click",
+          "target": "id=buscar",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c29",
+          "comment": "",
+          "command": "assertText",
+          "target": "id=resultado",
+          "targets": [],
+          "value": "El valor debe ser un numero"
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "s1",
+      "name": "busqueda",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6"
+      ]
+    }
+  ],
+  "urls": [
+    "http://localhost:5173/"
+  ],
+  "plugins": []
+}

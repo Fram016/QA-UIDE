@@ -1,0 +1,5 @@
+{
+  "spec_dir": "comparacion/jasmine",
+  "spec_files": ["*.spec.js"],
+  "env": { "random": false }
+}

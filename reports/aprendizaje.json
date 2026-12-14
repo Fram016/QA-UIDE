@@ -1,0 +1,45 @@
+{
+  "modelo": "LogisticRegression (scikit-learn), factores en one-hot",
+  "entrenamiento": {
+    "versiones": [
+      "f1-while-menor",
+      "f2-posicion-mas-uno",
+      "f3-sin-lista-vacia",
+      "f4-fin-corto"
+    ],
+    "filas": 576
+  },
+  "holdout": {
+    "versiones": [
+      "f5-sin-nulo",
+      "f6-sin-numero",
+      "f7-direccion-invertida"
+    ],
+    "filas": 432,
+    "fallan": 74
+  },
+  "exactitud": 0.822,
+  "lineaBaseSiempreNoFalla": 0.829,
+  "auc": 0.294,
+  "apfdHoldout": {
+    "generacion": 0.922,
+    "riesgo": 0.73,
+    "aprendido": 0.698
+  },
+  "apfdTodosLosFallos": {
+    "generacion": 0.914,
+    "riesgo": 0.631
+  },
+  "primeros10Aprendido": [
+    49,
+    1,
+    25,
+    121,
+    97,
+    73,
+    29,
+    69,
+    57,
+    61
+  ]
+}
